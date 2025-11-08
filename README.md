@@ -18,7 +18,7 @@ Mais do que um mecanismo de autenticação, a METAFREE constitui uma **infraestr
 
 ## 2. Princípio Central
 
-> **“Evidência refutável é prova verificável.”**
+> **“Evidência irrefutável é prova verificável.”**
 
 Toda ação significativa dentro de um processo corporativo (assinaturas, aprovações, movimentações de dados, decisões administrativas, auditorias, etc.) pode ser **convertida em metadado estruturado**, **assinada digitalmente** e **ancorada** na blockchain METAFREE.
 
